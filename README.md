@@ -1,7 +1,10 @@
 # Rootwise — Plant Hub MVP
 
-A case-study prototype of **Plant Hub**, a post-purchase plant-care feature for the fictional
-European plant marketplace Rootwise.
+**A one-hour product challenge,** set in a fictional European plant marketplace, Rootwise. In that hour I scoped the
+problem, decided what to build and built the first working version; I refined it over the next two days.
+
+The result is **Plant Hub**: after buying a plant, customers get care guides, optional watering reminders
+and relevant product suggestions for the plants they own.
 
 > "Plant care doesn't stop at checkout. Neither should our relationship with customers."
 
