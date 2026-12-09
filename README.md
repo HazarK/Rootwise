@@ -3,6 +3,8 @@
 **A one-hour product challenge,** set in a fictional European plant marketplace, Rootwise. In that hour I scoped the
 problem, decided what to build and built the first working version; I refined it over the next two days.
 
+**Try it:** https://rootwise-beige.vercel.app/ (a guide in the bottom-right corner walks you through three flows)
+
 The result is **Plant Hub**: after buying a plant, customers get care guides, optional watering reminders
 and relevant product suggestions for the plants they own.
 
